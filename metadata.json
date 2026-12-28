@@ -1,0 +1,10 @@
+{
+  "name": "OpenChat",
+  "description": "Interface web estilo ChatGPT para conversar, pesquisar, analisar e gerar imagens, usar voz e operar sandboxes com qualquer API compatível com OpenAI.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

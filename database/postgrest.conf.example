@@ -1,0 +1,14 @@
+# Exemplo de configuração do PostgREST no Northflank (variáveis de ambiente PGRST_*)
+# Nunca exponha PGRST_DB_URI ou PGRST_JWT_SECRET no frontend.
+
+PGRST_DB_URI="postgres://authenticator:SENHA_FORTE@postgres-service:5432/openchat"
+PGRST_DB_SCHEMAS="public"
+PGRST_DB_ANON_ROLE="web_anon"
+PGRST_JWT_SECRET="MESMO_SEGREDO_DE_APP_JWT_SECRET_COM_32_CARACTERES_MINIMO"
+PGRST_SERVER_PORT="3000"
+
+# Restrinja CORS às origens autorizadas (seu domínio Vercel) no proxy reverso / Northflank:
+# Access-Control-Allow-Origin: https://seu-app.vercel.app
+# Access-Control-Allow-Methods: GET, POST, PATCH, PUT, DELETE, OPTIONS
+# Access-Control-Allow-Headers: Authorization, Content-Type, Prefer
+# Access-Control-Expose-Headers: Content-Range, Preference-Applied

@@ -1,0 +1,37 @@
+node_modules/
+build/
+dist/
+dev-dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.openchat-auth.json*
+sandbox-gateway/node_modules/
+sandbox-gateway/dist/
+sandbox-gateway/.env*
+!sandbox-gateway/.env.example
+
+# Keys, certificates and secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.jks
+*.keystore
+
+# Databases, dumps and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+backups/
+
+# Local configs, IDEs and tool state
+*.local
+.vscode/
+.idea/
+.aistudio/
+.playwright-cli/

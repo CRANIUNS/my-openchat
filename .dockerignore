@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dev-dist/
+build/
+coverage/
+.git/
+.aistudio/
+.playwright-cli/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.openchat-auth.json*
+sandbox-gateway/
+database/
